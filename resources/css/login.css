@@ -1,0 +1,212 @@
+/* Login Page Styles - Split Screen Design */
+
+:root {
+    --auth-bg: #ffffff;
+    --primary-teal: #007774;
+    --primary-teal-dark: #005d5a;
+    --primary-teal-light: #00918d;
+    --text-main: #334155;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --input-focus: #007774;
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.login-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100vw;
+    background-color: var(--auth-bg);
+    margin: 0;
+    padding: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+/* Form Section (Left) */
+.auth-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10% 5%;
+    background-color: #f1f5f9;
+    background-image: radial-gradient(#e2e8f0 1px, transparent 1px); /* Smaller and lighter dots */
+    background-size: 24px 24px;
+    position: relative;
+    width: 100%;
+}
+
+.form-content {
+    width: 100%;
+    max-width: 310px; /* Even narrower form area */
+    margin: 0 auto;
+}
+
+@media (max-width: 992px) {
+    .auth-left {
+        padding: 2rem;
+        max-width: 100%;
+    }
+}
+
+/* Branding Section (Right) */
+.auth-right {
+    flex: 2.2; /* Much wider branding section, making auth-left narrower */
+    background: linear-gradient(135deg, var(--primary-teal) 0%, var(--primary-teal-dark) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Aztec/Hospital Pattern Overlay */
+.auth-right::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.1;
+    background-image: 
+        radial-gradient(circle at 2px 2px, rgba(255,255,255,0.4) 1px, transparent 0);
+    background-size: 30px 30px;
+}
+
+@media (max-width: 992px) {
+    .auth-right {
+        display: none; /* Hide branding on smaller screens to focus on the form */
+    }
+}
+
+/* Typography */
+.login-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+    color: white;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+}
+
+.login-subtitle {
+    font-size: 1.125rem;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 400px;
+}
+
+.hospital-logo img {
+    max-height: 120px;
+    margin-bottom: 2rem;
+    filter: brightness(0) invert(1); /* Make logo white if it's dark */
+}
+
+/* Form Elements */
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.65rem;
+    font-weight: 700;
+    color: #000000;
+    font-size: 1rem;
+}
+
+.input-icon-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon-wrapper input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.75rem;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    outline: none;
+    color: var(--text-main);
+}
+
+.input-icon-wrapper input:focus {
+    border-color: var(--input-focus);
+    box-shadow: 0 0 0 5px rgba(0, 119, 116, 0.15);
+}
+
+.input-icon {
+    position: absolute;
+    left: 1.25rem;
+    color: var(--text-muted);
+    font-size: 1.2rem;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 1rem;
+    cursor: pointer;
+    color: var(--text-muted);
+    transition: color 0.2s;
+}
+
+.toggle-password:hover {
+    color: var(--primary-teal);
+}
+
+/* Button */
+.login-btn {
+    width: 100%;
+    background-color: var(--primary-teal);
+    color: white;
+    padding: 0.875rem;
+    border: none;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+    margin-top: 1rem;
+}
+
+.login-btn:hover {
+    background-color: var(--primary-teal-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px -5px rgba(0, 119, 116, 0.4);
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
+
+/* Alert Styling */
+.alert {
+    padding: 1rem;
+    border-radius: 0.75rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.875rem;
+}
+
+.alert-danger {
+    background-color: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fee2e2;
+}
+
+.alert-success {
+    background-color: #f0fdf4;
+    color: #166534;
+    border: 1px solid #dcfce7;
+}

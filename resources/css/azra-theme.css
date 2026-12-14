@@ -1,0 +1,288 @@
+/*
+ * Azra Brand Color Override
+ * Primary/Teal: #007774
+ * Accent Green: #7bc441
+ */
+
+/* ===== CSS VARIABLES ===== */
+:root {
+  --azra-teal: #007774;
+  --azra-teal-dark: #005d5a;
+  --azra-teal-light: #00918d;
+  --azra-green: #7bc441;
+  --azra-green-dark: #5ea32e;
+}
+
+/* ===== GRADIENT OVERRIDES ===== */
+.bg-gradient-primary {
+  background: linear-gradient(87deg, #007774 0, #00918d 100%) !important;
+}
+
+.bg-gradient-default {
+  background: linear-gradient(87deg, #005d5a 0, #007774 100%) !important;
+}
+
+.bg-gradient-info {
+  background: linear-gradient(87deg, #00918d 0, #00b8b4 100%) !important;
+}
+
+/* ===== SIDEBAR ===== */
+.navbar-vertical .navbar-brand-img {
+  max-height: 2.5rem;
+}
+
+/* ===== TOP NAVBAR ===== */
+.navbar-top.navbar-dark {
+  background: linear-gradient(87deg, #007774 0, #00918d 100%) !important;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+  background-color: #007774 !important;
+  border-color: #007774 !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #005d5a !important;
+  border-color: #005d5a !important;
+}
+
+.btn-info {
+  background-color: #00918d !important;
+  border-color: #00918d !important;
+}
+
+/* ===== TEXT COLORS ===== */
+.text-primary,
+.text-blue {
+  color: #007774 !important;
+}
+
+.text-info {
+  color: #00918d !important;
+}
+
+/* ===== ICON SHAPES ===== */
+.icon-shape.bg-primary,
+.icon-shape.bg-info,
+.icon-shape.bg-blue {
+  background-color: #007774 !important;
+}
+
+.bg-info,
+.bg-blue {
+  background-color: #007774 !important;
+}
+
+/* ===== PROGRESS BARS ===== */
+.progress-bar.bg-gradient-primary,
+.progress-bar.bg-primary {
+  background: linear-gradient(87deg, #007774 0, #00918d 100%) !important;
+}
+
+/* ===== ACTIVE NAV LINK ===== */
+.navbar-nav .nav-link.active {
+  color: #007774 !important;
+}
+
+.navbar-nav .nav-item.active > .nav-link {
+  color: #007774 !important;
+}
+
+.navbar-nav .nav-link.active:before {
+  border-left-color: #007774 !important;
+}
+
+/* ===== SIDEBAR ACTIVE INDICATOR ===== */
+.navbar-vertical .navbar-nav .nav-link.active {
+  color: #007774 !important;
+}
+
+/* ===== SIDEBAR VERTICAL LEFT BORDER ACTIVE ===== */
+[class*="navbar-vertical"] .navbar-nav .nav-link.active::before {
+  border-left: 2px solid #007774 !important;
+}
+
+/* ===== INPUT GROUP FOCUS ===== */
+.input-group-alternative.focused {
+  border-color: #007774 !important;
+}
+
+/* ===== FORM CONTROL ALT FOCUS ===== */
+.form-control-alternative:focus {
+  border-color: #007774 !important;
+  box-shadow: 0 1px 3px rgba(0, 119, 116, 0.2), 0 1px 0 rgba(0, 0, 0, 0.02) !important;
+}
+
+/* ===== PAGINATION ===== */
+.page-item.active .page-link {
+  background-color: #007774 !important;
+  border-color: #007774 !important;
+}
+
+/* ===== BADGE ===== */
+.badge-primary {
+  background-color: #007774 !important;
+}
+
+/* ===== CARD HEADER GRADIENT ===== */
+.card.bg-gradient-default .card-header.bg-transparent {
+  background: transparent !important;
+}
+
+/* ===== NAV PILLS ACTIVE (charts tab) ===== */
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  background-color: #007774 !important;
+}
+
+/* ===== SIDEBAR BRAND ===== */
+.navbar-brand img {
+  filter: none;
+}
+
+/* ===== AUTH PAGES FILL ===== */
+.fill-default {
+  fill: #f8f9fe;
+}
+
+/* ===== HOVER LINK COLOR ===== */
+a:not([class]) {
+  color: #007774;
+}
+
+a:not([class]):hover {
+  color: #005d5a;
+}
+
+/* ===== MODERN SELECT DROPDOWNS ===== */
+select.form-control {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%231a8c8c' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 1rem center !important;
+    background-size: 12px !important;
+    padding-right: 2.5rem !important;
+    border-radius: 0.5rem !important;
+    border: 1px solid #e9ecef !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer !important;
+    background-color: #fff !important;
+}
+
+select.form-control:focus {
+    border-color: #007774 !important;
+    box-shadow: 0 0 0 0.2rem rgba(0, 119, 116, 0.15) !important;
+    outline: 0 !important;
+}
+
+/* Small dropdowns */
+select.form-control-sm {
+    padding-right: 2rem !important;
+    background-position: right 0.75rem center !important;
+}
+
+/* ===== NAVBAR USER PROFILE ENHANCEMENT ===== */
+.user-profile-link {
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    padding: 0.4rem 0.8rem !important;
+    border-radius: 50px !important;
+    transition: all 0.2s ease !important;
+    margin-left: 1rem !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.user-profile-link:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-color: rgba(255, 255, 255, 0.6) !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.user-profile-link .avatar {
+    border: 2px solid rgba(255, 255, 255, 0.8) !important;
+}
+
+/* ===== CHOICES.JS ULTRA-MODERN OVERRIDES ===== */
+.choices {
+    margin-bottom: 0 !important;
+    font-family: 'Open Sans', sans-serif !important;
+}
+
+.choices__inner {
+    background-color: #fff !important;
+    border: 1px solid #e9ecef !important;
+    border-radius: 0.5rem !important;
+    min-height: 40px !important;
+    padding: 0.35rem 1rem !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    font-size: 0.875rem !important;
+    color: #525f7f !important;
+}
+
+.choices.is-focused .choices__inner {
+    border-color: #007774 !important;
+    box-shadow: 0 0 0 3px rgba(0, 119, 116, 0.1) !important;
+}
+
+.choices__list--dropdown {
+    border-radius: 1rem !important;
+    box-shadow: 0 15px 35px rgba(50, 50, 93, 0.1), 0 5px 15px rgba(0, 0, 0, 0.07) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
+    margin-top: 10px !important;
+    z-index: 1050 !important;
+    overflow: hidden !important;
+    animation: choices-fade-in 0.2s ease-out !important;
+    padding: 5px !important;
+}
+
+@keyframes choices-fade-in {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.choices__list--dropdown .choices__item--selectable {
+    padding: 10px 15px !important;
+    border-radius: 0.5rem !important;
+    transition: all 0.15s ease !important;
+    margin: 2px 0 !important;
+    font-size: 0.875rem !important;
+}
+
+.choices__list--dropdown .choices__item--selectable.is-highlighted {
+    background-color: rgba(0, 119, 116, 0.08) !important;
+    color: #007774 !important;
+    font-weight: 600 !important;
+}
+
+.choices__list--dropdown .choices__item--selectable.is-selected {
+    background-color: #007774 !important;
+    color: #fff !important;
+}
+
+.choices__list--single {
+    padding: 0 !important;
+    font-weight: 500 !important;
+}
+
+/* Custom Arrow */
+.choices[data-type*="select-one"]:after {
+    border: 0 !important;
+    content: '\f107' !important;
+    font-family: 'Font Awesome 5 Free' !important;
+    font-weight: 900 !important;
+    color: #007774 !important;
+    right: 15px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    transition: transform 0.2s ease !important;
+}
+
+.choices[data-type*="select-one"].is-open:after {
+    transform: translateY(-50%) rotate(180deg) !important;
+    margin-top: 0 !important;
+}
+

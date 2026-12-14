@@ -1,0 +1,821 @@
+/* ============================================================
+   GLOBAL MOBILE-FIRST IMPROVEMENTS & COMPONENT STYLES
+============================================================ */
+
+/* Page Loading Indicator */
+#page-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(2px);
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+
+#page-loader .spinner-border {
+    width: 3rem;
+    height: 3rem;
+    color: #007774;
+}
+
+/* Backdrop Blur for Modals */
+.modal-backdrop.show {
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    border-radius: 1rem;
+}
+
+/* Theme Colors & Overrides */
+.bg-gradient-primary {
+    background: transparent !important; /* Make it transparent to show main-content pattern */
+}
+
+#navbar-main {
+    background: #007774 !important; /* Solid Azra Green */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08) !important;
+}
+
+.main-content {
+    background-color: #f8f9fa !important; /* Lighter Gray */
+    background-image: radial-gradient(#e2e8f0 1px, transparent 1px) !important; /* Lighter Dots */
+    background-size: 24px 24px !important;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Spacing adjustment: ensure header body has enough top margin/padding */
+.header-body {
+    padding-top: 2.5rem !important;
+}
+
+/* Card Distinction: Thicker borders for better contrast on patterned background */
+.card {
+    border: 1.5px solid #e2e8f0 !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03) !important;
+}
+
+/* Ensure footer and other containers are transparent/clean */
+.footer {
+    background: transparent !important;
+}
+
+.header-body, .container-fluid {
+    background: transparent !important;
+}
+
+/* Contrast adjustments for elements on gray pattern background */
+.header h6.h2, .header h2, .header span, .header p, .header h3,
+.main-content h5.text-white {
+    color: #32325d !important;
+}
+
+.main-content h5.text-white i {
+    color: #007774 !important;
+}
+
+/* Calendar day labels contrast (Mg, Sn, Sl, etc.) */
+.calendar-grid > div[style*="color: #adb5bd"],
+.calendar-grid > div[style*="color: rgb(173, 181, 189)"] {
+    color: #525f7f !important;
+    font-weight: 700 !important;
+}
+
+/* Legend & Small Text labels */
+.calendar-widget .text-xs, .text-muted.small {
+    color: #525f7f !important;
+}
+
+.header .opacity-8 {
+    opacity: 1 !important;
+    color: #525f7f !important;
+}
+
+.bg-orange {
+    background-color: #fb6340 !important;
+}
+
+.w-100-mobile {
+    width: auto;
+}
+@media (max-width: 767.98px) {
+    .w-100-mobile {
+        width: 100% !important;
+    }
+}
+
+.header h6.h2 {
+    font-size: 1.25rem !important;
+}
+
+/* Primary Color Standardizer */
+.text-primary, .nav-link-text.active {
+    color: #007774 !important;
+}
+
+.btn-primary {
+    background-color: #007774 !important;
+    border-color: #007774 !important;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: #005d5a !important;
+    border-color: #005d5a !important;
+}
+
+.nav-link.active, .nav-link.active i {
+    color: #007774 !important;
+}
+
+/* Tabel responsif: font & padding lebih kecil di HP */
+@media (max-width: 767.98px) {
+    /* Tabel */
+    .table td, .table th {
+        padding: 0.55rem 0.5rem !important;
+        font-size: 0.78rem !important;
+        vertical-align: middle !important;
+    }
+
+    /* Header page */
+    .header h6.h2 {
+        font-size: 1.25rem !important;
+    }
+    .header p.opacity-8 {
+        display: none !important;
+    }
+
+    /* Card header title */
+    .card-header h3, .card-header h4 {
+        font-size: 1rem !important;
+        margin-bottom: 0;
+    }
+
+    /* Tombol ukuran HP-friendly */
+    .btn {
+        padding: 0.35rem 0.65rem;
+        font-size: 0.8rem;
+    }
+    .btn-sm {
+        font-size: 0.75rem;
+    }
+
+    /* Modal optimizations for mobile visibility */
+    .modal-dialog {
+        margin: 1.5rem auto !important;
+        max-width: 92% !important; /* Brathing room from edges */
+    }
+    .modal-content {
+        border-radius: 0.75rem !important;
+    }
+    .modal-header {
+        padding: 1.1rem 1.25rem !important;
+        border-bottom: 1px solid #e9ecef !important;
+    }
+    .modal-title {
+        font-size: 0.95rem !important;
+        font-weight: 700 !important;
+    }
+    .modal-body {
+        max-height: 70vh !important;
+        padding: 1.1rem !important; /* Prevents text from touching edges */
+        overflow-y: auto;
+    }
+    /* Modal internal table refinement */
+    .modal-body .table td, 
+    .modal-body .table th {
+        font-size: 0.72rem !important;
+        padding: 0.45rem 0.3rem !important;
+    }
+
+    /* Container fluid: give more breathing room on sides */
+    .container-fluid {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+
+    /* Consistent card spacing on mobile to avoid 'colliding' */
+    .card {
+        margin-bottom: 1.5rem !important;
+    }
+
+    /* Spacing adjustment for cards on mobile */
+    #navbar-main {
+        margin-bottom: 2rem !important; /* Increased for better separation */
+    }
+
+    .container-fluid.mt--7 {
+        margin-top: 2.5rem !important; /* Increased for better separation */
+    }
+
+    .header-body {
+        padding-top: 2.5rem !important;
+    }
+
+    /* Increase top padding for page headers on mobile to avoid navbar overlap */
+    .header.pt-4 {
+        padding-top: 5rem !important;
+    }
+
+    /* Remove pb-8 padding from mobile header to reduce empty space */
+    .header.pb-8 {
+        padding-bottom: 0 !important;
+    }
+
+    /* Add padding-top to stat card columns on mobile */
+    .col-xl-3.col-lg-6 {
+        padding-top: 20px !important;
+    }
+
+    /* Reduce stat card bottom margin on mobile (was too large with mb-4) */
+    .card-stats.mb-4 {
+        margin-bottom: 0.75rem !important;
+    }
+
+    /* Filter form wrap ke bawah */
+    .d-flex.flex-nowrap {
+        flex-wrap: wrap !important;
+    }
+    .d-flex.flex-nowrap > div {
+        margin-bottom: 0.5rem;
+    }
+
+    /* Choices.js: full width di mobile */
+    .choices__inner {
+        min-width: 100% !important;
+    }
+
+    /* Pagination kecil */
+    .pagination .page-link {
+        padding: 0.3rem 0.55rem;
+        font-size: 0.75rem;
+    }
+
+    /* Badge lebih kecil */
+    .badge {
+        font-size: 0.65rem;
+        padding: 0.3em 0.55em;
+    }
+
+    /* Card padding */
+    .card-body {
+        padding: 0.85rem !important;
+    }
+
+    /* Alert lebih compact */
+    .alert {
+        padding: 0.6rem 0.9rem;
+        font-size: 0.82rem;
+    }
+
+    /* Icon + text di tombol: hide text, show icon saja */
+    .btn-hide-text-sm .btn-text {
+        display: none;
+    }
+
+    /* Remove forced stacking - let flex-center gap-1 handle it */
+    td .btn + form,
+    td .btn + .btn {
+        margin-top: 0;
+    }
+    td .d-inline {
+        display: inline-block !important;
+        margin-top: 0;
+    }
+}
+
+/* Navigasi bawah HP (Bottom Nav Hint) */
+@media (max-width: 767.98px) {
+    .main-content {
+        padding-bottom: 0;
+    }
+    /* Make sidebar toggler easy to tap */
+    .navbar-toggler {
+        padding: 0.5rem 0.75rem;
+    }
+
+    /* Mobile Navbar Background & Shadow Fix */
+    #navbar-main.navbar-top.d-lg-none {
+        background-color: #007774 !important;
+        position: sticky !important;
+        top: 0;
+        z-index: 1040;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+    }
+
+    /* Ensure dropdown doesn't push content */
+    #navbar-main .dropdown-menu {
+        z-index: 2000 !important;
+    }
+}
+
+/* =============================================================
+   DASHBOARD SPECIFIC STYLES
+============================================================= */
+#listBelumIsi .list-group-item {
+    border-left: 0;
+    border-right: 0;
+    padding: 1rem 1.5rem;
+    transition: all 0.2s;
+}
+
+#listBelumIsi .list-group-item:hover {
+    background-color: #f8f9fe;
+    padding-left: 2rem;
+    color: #5e72e4;
+}
+
+/* Layout Stability Dashboard */
+.dashboard-card-stats {
+    min-height: 110px;
+}
+
+.chart-container-dashboard {
+    min-height: 450px;
+}
+
+@media (max-width: 767.98px) {
+    /* Header less padding */
+    .dashboard-header {
+        padding-top: 1rem !important;
+        padding-bottom: 3rem !important;
+    }
+
+    /* Notification banner: stack vertically */
+    .alert.d-flex {
+        flex-direction: column !important;
+        text-align: center !important;
+        padding: 0.85rem !important;
+    }
+    .alert.d-flex .icon.icon-shape {
+        margin: 0 auto 0.75rem auto !important;
+    }
+    .alert.d-flex .ml-auto {
+        margin: 0.75rem auto 0 auto !important;
+    }
+
+    /* Chart container: shorter on mobile */
+    .chart-container-dashboard {
+        min-height: 280px !important;
+    }
+
+    /* Filter row: stack */
+    #dashboard-filter-form {
+        flex-direction: column !important;
+    }
+    #dashboard-filter-form .form-group,
+    #dashboard-filter-form > div {
+        width: 100% !important;
+        margin-right: 0 !important;
+        margin-bottom: 0.5rem;
+    }
+    #dashboard-filter-form select {
+        min-width: 100% !important;
+        width: 100% !important;
+    }
+
+    /* Stats cards: kompak */
+    .dashboard-card-stats .card-body {
+        padding: 0.75rem !important;
+    }
+    .dashboard-card-stats .h5.font-weight-bold {
+        font-size: 0.9rem !important;
+    }
+    .dashboard-card-stats h2.font-weight-bold {
+        font-size: 1.5rem !important;
+    }
+
+    /* Tabel belum isi: compact */
+    #listBelumIsi .list-group-item {
+        padding: 0.6rem 1rem;
+        font-size: 0.82rem;
+    }
+}
+
+/* =============================================================
+   DATA SUHU SPECIFIC STYLES
+============================================================= */
+.card-calendar-container, .card-table-container {
+    min-height: auto !important;
+}
+
+.data-suhu-table td, .data-suhu-table th {
+    padding: 0.75rem !important;
+    vertical-align: middle !important;
+}
+
+.data-suhu-pagination {
+    margin-bottom: 0;
+}
+.data-suhu-pagination .page-item.active .page-link {
+    background-color: #007774;
+    border-color: #007774;
+}
+.data-suhu-pagination .page-link {
+    color: #007774;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+}
+.data-suhu-pagination .page-link:hover {
+    color: #006e6b;
+}
+
+@media (max-width: 767.98px) {
+    /* Kalender: grid lebih kompak */
+    .calendar-grid .rounded-circle {
+        width: 28px !important;
+        height: 28px !important;
+        font-size: 0.7rem !important;
+    }
+    .calendar-grid > div {
+        font-size: 0.7rem !important;
+        margin-bottom: 10px !important;
+    }
+
+    /* Header suhu lebih kecil */
+    .data-suhu-header {
+        padding-bottom: 1.5rem !important;
+        padding-top: 1rem !important;
+    }
+
+    /* Filter: stack menjadi vertikal */
+    #filter-form-suhu {
+        flex-direction: column !important;
+    }
+    #filter-form-suhu > div {
+        width: 100% !important;
+        margin-right: 0 !important;
+        margin-bottom: 0.5rem;
+    }
+    #filter-form-suhu select {
+        min-width: 100% !important;
+        width: 100% !important;
+    }
+
+    /* Tabel kolom aksi: stack tombol */
+    .tbl-aksi-cell {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 4px;
+    }
+    .tbl-aksi-cell form, 
+    .tbl-aksi-cell .btn {
+        margin: 0 !important;
+        width: 100%;
+    }
+
+    /* mt--5 menjadi lebih dekat ke header */
+    .mobile-mt-pull {
+        margin-top: -2rem !important;
+    }
+}
+
+/* =============================================================
+   SHARED DASHBOARD & TABLE COMPONENTS (Extracted)
+============================================================= */
+.sticky-column, .sticky-col {
+    position: sticky;
+    left: 0;
+    background: white !important;
+    z-index: 10;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.thead-light .sticky-column, .thead-light .sticky-col {
+    background: #f6f9fc !important;
+}
+
+.highlight-row {
+    background-color: rgba(0, 119, 116, 0.15) !important;
+    transition: all 0.2s ease;
+    border-left: 4px solid #007774 !important;
+}
+
+.highlight-row td {
+    color: #007774 !important;
+    font-weight: 700 !important;
+}
+
+.md-table-container {
+    scrollbar-width: thin;
+    scrollbar-color: #007774 #f8f9fa;
+}
+
+.md-table-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.md-table-container::-webkit-scrollbar-thumb {
+    background: #007774;
+    border-radius: 10px;
+}
+
+/* Custom scrollbar styling for better look */
+.chart-scroll-wrapper::-webkit-scrollbar,
+.table-responsive::-webkit-scrollbar {
+    height: 10px;
+    width: 10px;
+}
+
+.chart-scroll-wrapper::-webkit-scrollbar-track,
+.table-responsive::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.chart-scroll-wrapper::-webkit-scrollbar-thumb,
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.chart-scroll-wrapper::-webkit-scrollbar-thumb:hover,
+.table-responsive::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* =============================================================
+   MANAGEMENT & FORM COMPONENTS (Extracted)
+============================================================= */
+.compact-form .form-group {
+    margin-bottom: 0.75rem !important;
+}
+
+.compact-form .form-control-label {
+    margin-bottom: 0.25rem !important;
+    font-size: 0.73rem !important;
+    color: #8898aa !important;
+    text-transform: uppercase;
+    letter-spacing: .025em;
+    font-weight: 600;
+    display: block;
+    text-align: left;
+}
+
+.compact-form .heading-small {
+    font-size: 0.75rem !important;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    margin-bottom: 0.5rem !important;
+}
+
+.compact-form hr {
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.compact-form .form-control-sm {
+    height: calc(1.5em + 0.5rem + 2px);
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* Badge Custom & Choices.js styling */
+.badge-custom {
+    display: inline-block !important;
+    background-color: #007774 !important;
+    border-color: #007774 !important;
+    color: #fff !important;
+    border-radius: 20px !important;
+    padding: 4px 12px !important;
+    font-size: 0.72rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.04em !important;
+    margin: 2px !important;
+    white-space: nowrap !important;
+    line-height: 1.5 !important;
+}
+
+.choices__inner {
+    background: #fff !important;
+    border: 1px solid #dee2e6 !important;
+    border-radius: .375rem !important;
+    padding: 0.35rem 0.5rem !important;
+    min-height: 42px !important;
+}
+
+.choices__list--multiple .choices__item {
+    background-color: #007774 !important;
+    border-color: #007774 !important;
+    border-radius: 20px !important;
+    padding: 3px 10px !important;
+    font-size: 0.78rem !important;
+    font-weight: 600 !important;
+}
+
+.choices__list--multiple .choices__item .choices__button {
+    border-left: 1px solid rgba(255,255,255,0.5) !important;
+    margin-left: 6px !important;
+    padding-left: 6px !important;
+    filter: none !important;
+}
+
+.choices[data-type*=select-multiple] .choices__button {
+    border-left-color: rgba(255,255,255,0.4) !important;
+}
+
+/* Utilities for Alignment */
+.gap-1 { gap: 0.25rem !important; }
+.gap-2 { gap: 0.5rem !important; }
+.gap-3 { gap: 1rem !important; }
+
+/* Ensure flex items are centered vertically */
+.flex-align-center {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.flex-center {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Mobile optimizations for cards */
+@media (max-width: 767.98px) {
+    .card-header .row > div {
+        text-align: left !important;
+        margin-bottom: 0.5rem;
+    }
+    .card-header .row > div:last-child {
+        margin-bottom: 0;
+    }
+    .btn-sm {
+        padding: 0.4rem 0.8rem !important;
+        font-size: 0.75rem !important;
+    }
+}
+
+/* =============================================================
+   SIDEBAR DRAWER UNIFICATION (Mobile & Tablet - CLEAN WHITE)
+============================================================= */
+@media (max-width: 991.98px) {
+    /* Set outer sidenav to occupy no space and have no background on mobile */
+    #sidenav-main.navbar-vertical {
+        background-color: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        height: 0 !important;
+        min-height: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: visible; /* Essential to let the collapsible sidebar-collapse-main show */
+    }
+
+    /* Transform Sidebar into Drawer */
+    .navbar-vertical .navbar-collapse {
+        display: block !important;
+        position: fixed !important;
+        top: 0 !important;
+        bottom: 0 !important;
+        left: -280px !important; /* Start hidden to the left */
+        width: 280px !important;
+        height: 100vh !important;
+        margin: 0 !important;
+        padding: 1.5rem !important;
+        z-index: 1050 !important;
+        background-color: #ffffff !important; /* Clean White */
+        box-shadow: 4px 0 15px rgba(0,0,0,0.05) !important;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+        overflow-y: auto !important;
+        visibility: hidden;
+    }
+
+    .navbar-vertical .navbar-collapse.show {
+        left: 0 !important;
+        visibility: visible;
+    }
+
+    /* Hilangkan overlay/backdrop agar putih tetap bersih */
+    .navbar-vertical .navbar-collapse.show::before {
+        display: none !important;
+    }
+
+    /* Brand Logo in Drawer (Normal version for white bg) */
+    .navbar-vertical .navbar-brand {
+        display: block !important;
+        text-align: left !important;
+        margin-bottom: 2rem !important;
+        padding: 0 !important;
+    }
+    .navbar-vertical .navbar-brand-img {
+        max-height: 2.5rem !important;
+        filter: none !important; /* Return to original colors */
+    }
+
+    /* Links & Icons in Drawer (Dark contrast) */
+    .navbar-vertical .navbar-nav .nav-link {
+        color: #333 !important; /* Dark text */
+        padding: 0.75rem 1rem !important;
+        margin-bottom: 2px;
+        font-weight: 500 !important;
+    }
+
+    .navbar-vertical .navbar-nav .nav-link i {
+        color: #666 !important; /* Medium gray icons */
+        min-width: 1.75rem;
+    }
+
+    .navbar-vertical .navbar-nav .nav-link.active,
+    .navbar-vertical .navbar-nav .nav-link:hover {
+        color: #007774 !important; /* Back to brand green for active/hover */
+        background-color: #f6f9fc !important; /* Very light gray bg */
+        border-radius: 0.5rem;
+    }
+
+    .navbar-vertical .navbar-nav .nav-link.active i {
+        color: #007774 !important;
+    }
+
+    /* Heading Section */
+    .navbar-vertical .navbar-heading {
+        color: #999 !important; /* Light gray headings */
+        font-size: 0.65rem !important;
+        padding-left: 1rem !important;
+        letter-spacing: .1em !important;
+        text-transform: uppercase !important;
+    }
+
+    /* Divider */
+    .navbar-vertical hr.my-3 {
+        border-top: 1px solid #eee !important; /* Very light border */
+        margin: 1.5rem 0 !important;
+    }
+
+    /* Dropdown Submenu */
+    .navbar-vertical .nav-sm .nav-link {
+        padding-left: 3rem !important;
+        font-size: 0.85rem !important;
+        color: #666 !important;
+    }
+
+    /* Navbar Collapse Header (Mobile Sidebar Header) */
+    .navbar-collapse-header {
+        display: block !important; /* Force override Argon hiding this at 768px */
+        margin-bottom: 2rem;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid #e9ecef;
+    }
+
+    .collapse-brand img {
+        height: 36px;
+    }
+
+    .collapse-close {
+        text-align: right;
+    }
+
+    .collapse-close .navbar-toggler {
+        position: relative;
+        width: 20px;
+        height: 20px;
+        padding: 0;
+        cursor: pointer;
+        background-color: transparent;
+        border: 0;
+    }
+
+    .collapse-close .navbar-toggler span {
+        position: absolute;
+        display: block;
+        width: 20px;
+        height: 2px;
+        background: #adb5bd;
+    }
+
+    .collapse-close .navbar-toggler span:first-child {
+        transform: rotate(45deg);
+    }
+
+    .collapse-close .navbar-toggler span:last-child {
+        transform: rotate(-45deg);
+    }
+}
+
+/* Ensure background content is correctly offset only on Desktop */
+@media (min-width: 992px) {
+    .main-content {
+        margin-left: 250px !important;
+    }
+    .navbar-vertical {
+        display: block !important;
+        visibility: visible !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .main-content {
+        margin-left: 0 !important;
+    }
+}
+
